@@ -1,6 +1,6 @@
-### User story backlog
+## User story backlog
 
-## When **creating** a new backlog item:  
+### When **creating** a new backlog item:  
 **ID**: Choose the next highest integer available.  
 **Type**: 'Feature', 'Bug', 'Technical' (re-factoring, cleanup, etc.), 'Other'  
 **As a/an...**: 'User', 'Household Admin', 'Household Member', etc.  
