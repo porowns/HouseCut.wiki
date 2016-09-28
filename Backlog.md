@@ -9,5 +9,7 @@ When **creating** a new backlog item:
 **Priority**: 'Critical', 'High', 'Medium', 'Low'  
 **Status**: 'Done', 'Testing', 'In progress', 'None' or ''  
   
+  
+  
 ID | Type | As a/an... | I want to... | Notes | Priority | Status
 --- | --- | -----------| ------------ | ----- | -------- | ----- 
