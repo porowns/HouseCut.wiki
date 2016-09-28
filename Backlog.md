@@ -15,4 +15,4 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 --- | --- | -----------| ------------ | ----- | -------- | ----- 
 0 | Feature | User | create an account | | Critical | 
 1 | Feature | User | change my password | | Critical | 
-2 | Feature | User | start a Household | Automatically be an Admin | | Critical | 
+2 | Feature | User | start a Household | Automatically be an Admin | Critical | 
