@@ -9,10 +9,26 @@
 **Priority**: 'Critical', 'High', 'Medium', 'Low'  
 **Status**: 'Done', 'Testing', 'In progress', 'None' or ''  
   
-  
+ 
+# Server side
   
 ID | Type | As a/an... | I want to... | Notes | Priority | Status
 --- | --- | -----------| ------------ | ----- | -------- | ----- 
-0 | Feature | User | create an account | | Critical | 
-1 | Feature | User | change my password | | Critical | 
-2 | Feature | User | start a Household | Automatically be an Admin | Critical | 
+0 | Feature | User | create an account (server-side) | | Critical | **Done**
+1 | Feature | User | login to my account (server-side) | | Critical | **Done**
+2 | Feature | User | change my password (server-side) | | Critical | 
+3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | 
+4 | Feature | User | join a Household (server-side) | with a code? | Critical | In progress
+6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | | Critical | 
+
+# Client side
+
+ID | Type | As a/an... | I want to... | Notes | Priority | Status
+--- | --- | -----------| ------------ | ----- | -------- | ----- 
+0 | Feature | User | create an account (client-side) | | Critical | In progress
+1 | Feature | User | login to my account (client-side) | | Critical | In progress
+2 | Feature | User | change my password (client-side) | | Critical | 
+3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | 
+4 | Feature | User | join a Household (client-side) | with a code? | Critical | In progress
+5 | Feature | Household Admin | invite users to my Household | with a code by text? | Critical | 
+6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | | Critical | 
