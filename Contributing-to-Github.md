@@ -8,8 +8,6 @@ Google helps for these
 
      git clone git@github.com:porowns/HouseCut.git 
 
-             (copy this link from Github [Clone or Download] button
-
 3. Open up housecut folder in Android Studio, do some stuff, make some changes, save
 4. Add your changes
 
