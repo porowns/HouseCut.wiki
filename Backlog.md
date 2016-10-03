@@ -21,6 +21,7 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 4 | Feature | User | join a Household (server-side) | with a code? | Critical | In progress
 6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | | Critical | 
 7 | Feature | User | delete my account (server-side) | still need to propagate to Household once that's done | Critical | In progress
+8 | Feature | Household Member | add a task to my Household's task list | | Critical | In progress
 
 # Client side
 
