@@ -1,6 +1,6 @@
 ## User story backlog
 
-### When **creating** a new backlog item:  
+### When **creating** or **editing** a new backlog item (do not delete any backlog items!):  
 **ID**: Choose the next highest integer available.  
 **Type**: 'Feature', 'Bug', 'Technical' (re-factoring, cleanup, etc.), 'Other'  
 **As a/an...**: 'User', 'Household Admin', 'Household Member', etc.  
@@ -24,6 +24,12 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 8 | Feature | Household Member | add a task to my Household's task list (server-side)| | Critical | 
 9 | Feature | Household Member | get my Household's task list (server-side)| | Critical | **Testing**
 10 | Feature | Household Member | get my or my roommate's task list (server-side)| | Critical | **Testing**
+11 | Feature | Household Member | add a task to my household's task list (server-side) |  | Critical | 
+12 | Feature | Household Member | delete a task from my household's task list (server-side) | | Critical |
+13 | Feature | Household Member | edit a task in my household's task list (server-side) | this includes marking as 'done' so the task goes forward in rotation or gets deleted if no rotation or recurrence (side-note: do we want a history of completed tasks for each user? Or number of completed tasks?) | Critical | 
+14 | Feature | Household Admin | kick other household members from my household (server-side) | | Critical |
+15 | Feature | Household Member | leave a household (server-side) | can a sole admin leave a household? no, right? | Critical |
+
 
 # Client side
 
