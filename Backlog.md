@@ -17,13 +17,13 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 0 | Feature | User | create an account (server-side) | | Critical | **Done**
 1 | Feature | User | login to my account (server-side) | | Critical | **Done**
 2 | Feature | User | change my password (server-side) | | Critical | 
-3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | 
+3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | In progress
 4 | Feature | User | join a Household (server-side) | with a code? | Critical | In progress
-6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | | Critical | 
-7 | Feature | User | delete my account (server-side) | still need to propagate to Household once that's done | Critical | In progress
+6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | | Critical | **Done**
+7 | Feature | User | delete my account (server-side) | still need to propagate to Household once that's done | Critical | In progress **check notes**
 8 | Feature | Household Member | add a task to my Household's task list (server-side)| | Critical | 
-9 | Feature | Household Member | get my Household's task list (server-side)| | Critical | In progress
-10 | Feature | Household Member | get my or my roommate's task list (server-side)| | Critical | In progress
+9 | Feature | Household Member | get my Household's task list (server-side)| | Critical | **Testing**
+10 | Feature | Household Member | get my or my roommate's task list (server-side)| | Critical | **Testing**
 
 # Client side
 
