@@ -35,9 +35,9 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 
 ID | Type | As a/an... | I want to... | Notes | Priority | Status
 --- | --- | -----------| ------------ | ----- | -------- | ----- 
-0 | Feature | User | create an account (client-side) | | Critical | In progress
-1 | Feature | User | login to my account (client-side) | | Critical | In progress
-2 | Feature | User | change my password (client-side) | | Critical | 
+0 | Feature | User | create an account (client-side) | send account info to server | Critical | In progress
+1 | Feature | User | login to my account (client-side) | validate account information | Critical | In progress
+2 | Feature | User | change my password (client-side) | validate account information and request new password | Critical | 
 3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | 
 4 | Feature | User | join a Household (client-side) | with a code? | Critical | In progress
 5 | Feature | Household Admin | invite users to my Household | with a code by text? | Critical | 
