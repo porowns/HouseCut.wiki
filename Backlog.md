@@ -27,8 +27,10 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 11 | Feature | Household Member | add a task to my household's task list (server-side) |  | Critical | 
 12 | Feature | Household Member | delete a task from my household's task list (server-side) | | Critical |
 13 | Feature | Household Member | edit a task in my household's task list (server-side) | this includes marking as 'done' so the task goes forward in rotation or gets deleted if no rotation or recurrence (side-note: do we want a history of completed tasks for each user? Or number of completed tasks?) | Critical | 
-14 | Feature | Household Admin | kick other household members from my household (server-side) | | Critical |
-15 | Feature | Household Member | leave a household (server-side) | can a sole admin leave a household? no, right? | Critical |
+14 | Feature | Household Admin | add other users to my household (server-side) | | Critical | **Testing**
+15 | Feature | Household Admin | kick other household members from my household (server-side) | | Critical | **Testing**
+16 | Feature | Household Member | leave a household (server-side) | | Critical | **Testing**
+17 | Feature | Household Member| join a household (server-side) | | Critical | **Testing**
 
 
 # Client side
