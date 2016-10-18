@@ -31,6 +31,8 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 15 | Feature | Household Admin | kick other household members from my household (server-side) | | Critical | **Testing**
 16 | Feature | Household Member | leave a household (server-side) | | Critical | **Testing**
 17 | Feature | Household Member| join a household (server-side) | | Critical | **Testing**
+18 | Feature | Household Member | get a list of my roommates (server-side) | | Critical | **Done**
+
 
 
 # Client side
@@ -47,5 +49,4 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 7 | Feature | User | show Login page | display login page | Critical | Complete
 8 | Feature | User | show Register page | display register page | Critical | Complete
 9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete (was broken by addition to register page xml)
-10 | Feature | User | Be able to enter information on Login Page | input information | Critical | Complete
-11 | Feature | User | Be able to enter information on Register Page | input information | Critical | Complete
+
