@@ -47,4 +47,5 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 7 | Feature | User | show Login page | display login page | Critical | Complete
 8 | Feature | User | show Register page | display register page | Critical | Complete
 9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete (was broken by addition to register page xml)
-
+10 | Feature | User | Be able to enter information on Login Page | input information | Critical | Complete
+11 | Feature | User | Be able to enter information on Register Page | input information | Critical | Complete
