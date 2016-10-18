@@ -39,6 +39,8 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 1 | Feature | User | login to my account (client-side) | validate account information | Critical | In progress
 2 | Feature | User | change my password (client-side) | validate account information and request new password | Critical | 
 3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | 
-4 | Feature | User | join a Household (client-side) | with a code? | Critical | In progress
+4 | Feature | User | join a Household (client-side) | with a token? | Critical | In progress
 5 | Feature | Household Admin | invite users to my Household | with a code by text? | Critical | In progress
 6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | | Critical | In progress
+7 | Feature | User | show Login page | display login page | Critical | Complete
+8 | Feature | User | show Register page | display register page | Critical | Complete
