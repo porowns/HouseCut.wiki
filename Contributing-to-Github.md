@@ -20,3 +20,39 @@ Google helps for these
 6. Push your changes
 
      git push origin master
+
+If you want to work on a branch separate from master (which you **should** do):
+
+1. Create the branch
+
+     git branch branchname
+
+2. Switch to the branch
+
+     git checkout branchname
+
+3. Make your changes, add and commit files like usual.
+
+     git add filenames
+     git commit -m "Commit message"
+
+4. Push to the branch you made
+
+     git push origin branchname
+
+If at any point you forget which branch you're on, you can check with 'git status'.
+
+Say you've finished what you were working on in the branch, so you want to merge it with master.
+
+1. Switch back to master
+
+     git checkout master
+
+2. Merge the branch you made. If something goes wrong, there were merge conflicts that you need to fix. This means you didn't do 'git pull' often enough during your development in your branch.
+
+     git merge branchname
+
+3. Delete the local and remote branches.
+
+     git branch -d branchname
+     git push origin --delete branchname
