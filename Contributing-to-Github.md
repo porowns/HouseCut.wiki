@@ -1,9 +1,9 @@
+## Getting started and pushing commits
+
 - Install Git
 - Add your SSH key to your account
 
 Google helps for these
-
-## Getting started and pushing commits
 
 1. Create a folder for your project
 2. Clone the Github repository (folder)
