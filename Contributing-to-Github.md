@@ -3,6 +3,8 @@
 
 Google helps for these
 
+## Getting started and pushing commits
+
 1. Create a folder for your project
 2. Clone the Github repository (folder)
 
@@ -20,6 +22,8 @@ Google helps for these
 6. Push your changes
 
      git push origin master
+
+## Branching
 
 If you want to work on a branch separate from master (which you **should** do):
 
@@ -41,6 +45,8 @@ If you want to work on a branch separate from master (which you **should** do):
      git push origin branchname
 
 If at any point you forget which branch you're on, you can check with 'git status'.
+
+## Merging
 
 Say you've finished what you were working on in the branch, so you want to merge it with master.
 
