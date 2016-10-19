@@ -6,7 +6,7 @@ Google helps for these
 1. Create a folder for your project
 2. Clone the Github repository (folder)
 
-     git clone git@github.com:porowns/HouseCut.git 
+     git clone (clone link goes here)
 
 3. Open up housecut folder in Android Studio, do some stuff, make some changes, save
 4. Add your changes
