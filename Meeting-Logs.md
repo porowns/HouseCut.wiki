@@ -5,3 +5,15 @@ Members: Jose, Adam, Nick
 Topic: Linking household member java to login and register XML
 
 Product: change design of login and register XML, began linking java and XML in zipped project on n-johnson11-patch branch
+
+
+
+October 28, 2016
+
+Group Meeting
+
+Members Present: Jose, Nick, Chris, Ken, Logan, Kaleb, Adam
+
+Notes: Reviewed Git/talked about Household class REST requests/discussed state of backend & frontend/Need to merge old branches/make regular commits/talked about Household Admin class/taught Nick Git/deleted Nick's branch, as well as the Household Admin one
+
+
