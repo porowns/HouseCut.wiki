@@ -19,3 +19,13 @@ Members Present: Jose, Nick, Chris, Ken, Logan, Kaleb, Adam
 Notes: Reviewed Git/talked about Household class REST requests/discussed state of backend & frontend/Need to merge old branches/make regular commits/talked about Household Admin class/taught Nick Git/deleted Nick's branch, as well as the Household Admin one
 
 
+  
+
+
+#November 4, 2016
+
+Group Meeting
+
+Members Present: Jose, Nick, Kaleb, Adam, Logan, Chris, Ken
+
+Notes: Talked about design of the current page. Discussed the flow of the app from the login page, along with the roles of specific pages in the app. Talked about types of tasks (recurring, rotational, free-for-all). Talked about design for home page.
