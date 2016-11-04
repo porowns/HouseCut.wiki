@@ -18,7 +18,7 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 1 | Feature | User | login to my account (server-side) | | Critical | **Done**
 2 | Feature | User | change my password (server-side) | | Critical | 
 3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | Done
-4 | Feature | User | join a Household (server-side) | with a code? | Critical | Near Completion
+4 | Feature | User | join a Household (server-side) |  | Critical | Done
 6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | should a sole admin be allowed to revoke their own admin privileges? | Critical | **Done** (check notes)
 7 | Feature | User | delete my account (server-side) | still need to propagate to Household once that's done | Critical | In progress **check notes**
 8 | Feature | Household Member | add a task to my Household's task list (server-side)| | Critical | 
