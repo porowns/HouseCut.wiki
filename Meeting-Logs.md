@@ -29,3 +29,14 @@ Group Meeting
 Members Present: Jose, Nick, Kaleb, Adam, Logan, Chris, Ken
 
 Notes: Talked about design of the current page. Discussed the flow of the app from the login page, along with the roles of specific pages in the app. Talked about types of tasks (recurring, rotational, free-for-all). Talked about design for home page.
+
+
+
+
+#November 6, 2016
+
+Members: Jose, Adam, Nick
+
+Topic: XML and Java linking
+
+Product: XML and Java closer. Java calls server but some issues. XML looks good but issues with user input.
