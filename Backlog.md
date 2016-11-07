@@ -17,21 +17,20 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 0 | Feature | User | create an account (server-side) | | Critical | **Done**
 1 | Feature | User | login to my account (server-side) | | Critical | **Done**
 2 | Feature | User | change my password (server-side) | | Critical | 
-3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | Done
-4 | Feature | User | join a Household (server-side) |  | Critical | Done
-6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | should a sole admin be allowed to revoke their own admin privileges? | Critical | **Done** (check notes)
+3 | Feature | User | start a Household (server-side) | Automatically be an Admin | Critical | **Done**
+4 | Feature | User | join a Household (server-side) |  | Critical | **Done**
+6 | Feature | Household Admin | give/take admin privileges from my Household's members (server-side) | | Critical | **Done** (testing)
 7 | Feature | User | delete my account (server-side) | still need to propagate to Household once that's done | Critical | In progress **check notes**
-8 | Feature | Household Member | add a task to my Household's task list (server-side)| | Critical | 
 9 | Feature | Household Member | get my Household's task list (server-side)| | Critical | **Testing**
 10 | Feature | Household Member | get my or my roommate's task list (server-side)| | Critical | **Testing**
-11 | Feature | Household Member | add a task to my household's task list (server-side) |  | Critical | 
-12 | Feature | Household Member | delete a task from my household's task list (server-side) | | Critical |
+11 | Feature | Household Member | add a task to my household's task list (server-side) |  | Critical |  In progress
+12 | Feature | Household Member | delete a task from my household's task list (server-side) | | Critical | 
 13 | Feature | Household Member | edit a task in my household's task list (server-side) | this includes marking as 'done' so the task goes forward in rotation or gets deleted if no rotation or recurrence (side-note: do we want a history of completed tasks for each user? Or number of completed tasks?) | Critical | 
 14 | Feature | Household Admin | add other users to my household (server-side) | | Critical | **Testing**
 15 | Feature | Household Admin | kick other household members from my household (server-side) | | Critical | **Testing**
 16 | Feature | Household Member | leave a household (server-side) | | Critical | **Testing**
 17 | Feature | Household Member| join a household (server-side) | | Critical | **Testing**
-18 | Feature | Household Member | get a list of my roommates (server-side) | | Critical | **Done**
+18 | Feature | Household Member | get a list of my roommates (server-side) | | Critical | **Testing**
 
 
 
