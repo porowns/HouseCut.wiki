@@ -40,3 +40,14 @@ Members: Jose, Adam, Nick
 Topic: XML and Java linking
 
 Product: XML and Java closer. Java calls server but some issues. XML looks good but issues with user input.
+
+
+
+
+#November 8, 2016
+
+Members: Adam, Nick
+
+Topic: XML and Java linking
+
+Product: Continued with linking client-side with server. Fixed Housecut app skip frame problems. Fixed house_member_class register() function. Successfully used register inside of app, returned successful registration. App now goes to confirmation pages successfully.
