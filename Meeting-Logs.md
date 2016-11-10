@@ -20,6 +20,14 @@ Notes: Reviewed Git/talked about Household class REST requests/discussed state o
 
 
   
+#November 1, 2016
+
+Pair Programming
+
+Members Present: Chris/Simon
+
+Notes: Reviewed Git. Edited JS files for user get task list command
+
 
 
 #November 4, 2016
