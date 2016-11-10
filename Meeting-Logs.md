@@ -59,3 +59,12 @@ Members: Adam, Nick
 Topic: XML and Java linking
 
 Product: Continued with linking client-side with server. Fixed Housecut app skip frame problems. Fixed house_member_class register() function. Successfully used register inside of app, returned successful registration. App now goes to confirmation pages successfully.
+
+
+#November 10, 2016
+
+Members: Adam, Nick, Jose, Logan
+
+Topic: Login XML and Java linking
+
+Product: Linked Login XML to the server and fixed call to server on login and JSON object handling.
