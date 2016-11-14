@@ -79,3 +79,12 @@ Talked about the current status of the project. Front end is connected to the ba
 
 Bug : /createhousehold, if no houseHoldID, doesn't work
 
+#November 14, 2016 @ 11:30 PM
+
+Members : Chris, Kaleb
+
+Topic : Paired Programming
+
+Product : Cleaned up /createtask and finished /deletetask
+User can now create a household task.
+User can not delete a household task.
