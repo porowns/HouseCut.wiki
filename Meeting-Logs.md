@@ -87,4 +87,4 @@ Topic : Paired Programming
 
 Product : Cleaned up /createtask and finished /deletetask
 User can now create a household task.
-User can not delete a household task.
+User can now delete a household task.
