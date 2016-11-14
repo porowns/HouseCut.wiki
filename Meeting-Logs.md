@@ -68,3 +68,14 @@ Members: Adam, Nick, Jose, Logan
 Topic: Login XML and Java linking
 
 Product: Linked Login XML to the server and fixed call to server on login and JSON object handling.
+
+#November 14, 2016
+
+Members : Kaleb, Nick, Jose, Chris
+
+Topic : Checking in & next steps
+
+Talked about the current status of the project. Front end is connected to the backend, lots of work to do. Backlog is updated for frontend, user can create an account and login to an account. Tasklist is almost done on the backend, need to write tests and quality of life functions. Found a small bug while running through the login on the application, was not returning household ID. Turns out we just have to push new version to the server...
+
+Bug : /createhousehold, if no houseHoldID, doesn't work
+
