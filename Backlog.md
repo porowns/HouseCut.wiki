@@ -45,7 +45,7 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | 
 4 | Feature | User | join a Household (client-side) | with a token? | Critical | In Progress
 5 | Feature | Household Admin | invite users to my Household | with a code by text? | Critical | In progress
-6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | | Critical | Testing
+6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | must have at least one admin at all times | Critical | Testing
 7 | Feature | User | show Login page | display login page | Critical | Complete
 8 | Feature | User | show Register page | display register page | Critical | Complete
 9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete 
