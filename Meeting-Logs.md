@@ -96,3 +96,11 @@ Members: Jose, Nick, Adam
 Topic: XML, Java, and Next Steps
 
 Product: Researched how to do a settings toolbar, discussed java. Began implementing a simple version of the main page with a toolbar. Worked on debugging the Household Member class and adding the deleteUser function. 
+
+#November 18, 2016
+
+Members: Ken, Adam
+
+Topic: Household Class and REST Server calls
+
+Product: Discussed how to implement server calls in the Household class.
