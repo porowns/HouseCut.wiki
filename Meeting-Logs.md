@@ -104,3 +104,11 @@ Members: Ken, Adam
 Topic: Household Class and REST Server calls
 
 Product: Discussed how to implement server calls in the Household class.
+
+#November 20th, 2016
+
+Members: Nick, Adam, Chris, Logan, Kaleb, Simon
+
+Topic: Work meeting
+
+Product: Worked on server-side tests. Worked on client-side login error checking, create/join household page, refactoring.
