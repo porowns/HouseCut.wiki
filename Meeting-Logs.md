@@ -112,3 +112,11 @@ Members: Nick, Adam, Chris, Logan, Kaleb, Simon
 Topic: Work meeting
 
 Product: Worked on server-side tests. Worked on client-side login error checking, create/join household page, refactoring.
+
+#November 21st, 2016
+
+Members: Chris, Simon
+
+Topic: Work meeting
+
+Product: Pair programmed two routes for the server. Chris did client-side stuff 
