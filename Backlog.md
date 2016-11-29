@@ -32,8 +32,9 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 16 | Feature | Household Member | leave a household (server-side) | | Critical | **Testing**
 17 | Feature | Household Member| join a household (server-side) | | Critical | **Testing**
 18 | Feature | Household Member | get a list of my roommates (server-side) | | Critical | **Testing**
-
-
+19 | Feature | User | Create a grocery item | | Critical | **Testing**
+20 | Feature | User | Delete a grocery item | | Critical | **Testing**
+21 | Functionality | Client | GET the grocery list | | Critical | **Testing**
 
 # Client side
 
