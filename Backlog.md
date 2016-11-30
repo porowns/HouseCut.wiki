@@ -43,7 +43,7 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 0 | Feature | User | create an account (client-side) | send account info to server | Critical | Complete
 1 | Feature | User | login to my account (client-side) | validate account information | Critical | Complete
 2 | Feature | User | change my password (client-side) | validate account information and request new password | Critical | 
-3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | 
+3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | Done
 4 | Feature | User | join a Household (client-side) | with a token? | Critical | Done
 6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | must have at least one admin at all times | Critical | Testing
 7 | Feature | User | show Login page | display login page | Critical | Complete
@@ -51,3 +51,5 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete 
 10 | Feature | User | View my Household's tasks | | Critical | Done
 11 | Feature | User | Create a new task | | Critical | Done
+12 | Feature | User | View Roommates in Home Page | | Critical | In Progress
+13 | Feature | User | Show Grocery List | | Critical | In Progress
