@@ -18,3 +18,11 @@ Starting the Backend
 
 
 Starting the Frontend
+
+1. Open Android Studio
+2. In the toolbar, go to File > Open.. , then navigate to the downloaded repository, and within the main Housecut folder, open the "housecut" folder as an Android Studio project.
+3. Hit the Run button on the toolbar (or hit Shift + F10). 
+4. If you have not already done so, Create a New Virtual Device by hitting the button that says so at the bottom of the popup window.
+5. Select the device you've created
+6. Once the emulator is running, depending on your computer, you may have to hit the run button again to run the actual app.
+7. Make sure the Server (Backend) is running! Otherwise, the functions that call the server (Login, Register, etc...) will not work.
