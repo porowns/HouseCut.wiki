@@ -120,3 +120,11 @@ Members: Chris, Simon
 Topic: Work meeting
 
 Product: Pair programmed two routes for the server. Chris did client-side stuff 
+
+#November 29, 2016
+
+Members: Jose, Nick, Adam
+
+Topic: Feature Implementation and Bug Fixing
+
+Product: Fixed a few Registration bugs, and added features for Grocery List, Settings, and created the pages for all Setting options
