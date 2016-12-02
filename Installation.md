@@ -2,9 +2,9 @@ Work in progress.
 
 Installing Dependencies
 
-1. Install Node (link here)
+1. Install Node ([Link Here](https://nodejs.org/en/download/))
 
-2. Install Android Studio (link here)
+2. Install Android Studio ([Link here](https://developer.android.com/studio/index.html))
 3. Clone the Project (git clone [link here])
 
 Starting the Backend
