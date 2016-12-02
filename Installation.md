@@ -8,6 +8,7 @@ Installing Dependencies
 3. Clone the Project (git clone [link here])
 
 Starting the Backend
+
 1. Navigate to the sever folder
 2. Run "npm install" if this is your first time running
 3. Run "npm start"
