@@ -51,5 +51,5 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete 
 10 | Feature | User | View my Household's tasks | | Critical | Done
 11 | Feature | User | Create a new task | | Critical | Done
-12 | Feature | User | View Roommates in Home Page | | Critical | In Progress
-13 | Feature | User | Show Grocery List | | Critical | In Progress
+12 | Feature | User | View Roommates in Home Page | | Critical | Done
+13 | Feature | User | Show Grocery List | | Critical | Done
