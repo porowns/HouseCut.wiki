@@ -5,7 +5,7 @@ Installing Dependencies
 1. Install Node ([Link Here](https://nodejs.org/en/download/))
 
 2. Install Android Studio ([Link here](https://developer.android.com/studio/index.html))
-3. Clone the Project (git clone [link here])
+3. Download the Project ([Link here](https://github.com/porowns/HouseCut/archive/master.zip))
 
 Starting the Backend
 
