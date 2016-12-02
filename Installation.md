@@ -1,7 +1,9 @@
 Work in progress.
 
 Installing Dependencies
+
 1. Install Node (link here)
+
 2. Install Android Studio (link here)
 3. Clone the Project (git clone [link here])
 
