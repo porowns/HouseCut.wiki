@@ -46,9 +46,9 @@ ID | Type | As a/an... | I want to... | Notes | Priority | Status
 3 | Feature | User | start a Household (client-side) | Automatically be an Admin | Critical | Done
 4 | Feature | User | join a Household (client-side) | with a token? | Critical | Done
 6 | Feature | Household Admin | give/take admin privileges from my Household's members (client-side) | must have at least one admin at all times | Critical | Testing
-7 | Feature | User | show Login page | display login page | Critical | Complete
-8 | Feature | User | show Register page | display register page | Critical | Complete
-9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Complete 
+7 | Feature | User | show Login page | display login page | Critical | Done
+8 | Feature | User | show Register page | display register page | Critical | Done
+9 | Feature | User | Reach Register page from Login Page | functional register button | Critical | Done 
 10 | Feature | User | View my Household's tasks | | Critical | Done
 11 | Feature | User | Create a new task | | Critical | Done
 12 | Feature | User | View Roommates in Home Page | | Critical | Done
